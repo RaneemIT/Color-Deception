@@ -1,4 +1,5 @@
-# Color-Deception
+# Color-Deception | team project
+
 Developed a multiplayer game using Java, implementing a local server-based environment to enable communication between multiple players over a network.
 # Technologies:
 - Java
